@@ -1,155 +1,62 @@
+/* css/styles.css */
 :root {
-    --bg-color: #100923;
-    --text-color: #f8f5ff;
-    --primary-color: #a855f7;
-    --secondary-color: #d946ef;
-    --card-bg: rgba(42, 20, 70, 0.85);
-    --muted-color: #c4a1ff;
-}
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
+    --bg-color: #f4f6f9;
+    --text-color: #333;
+    --primary-color: #1a5276;
+    --card-bg: #ffffff;
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, sans-serif;
-    background:
-        radial-gradient(circle at 15% 10%, #39105c 0, transparent 35%),
-        radial-gradient(circle at 85% 45%, #281052 0, transparent 35%),
-        var(--bg-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
     color: var(--text-color);
     margin: 0;
     padding: 0;
-    min-height: 100vh;
 }
-
-/* ENCABEZADO */
 
 header {
-    background: linear-gradient(120deg, #3b0764, #170a35 65%, #581c87);
+    background-color: var(--primary-color);
     color: white;
-    padding: 4rem 2rem;
+    padding: 2rem;
     text-align: center;
-    border-bottom: 1px solid rgba(217, 70, 239, 0.4);
-    box-shadow: 0 10px 40px rgba(168, 85, 247, 0.15);
 }
-
-header h1 {
-    font-size: clamp(2rem, 5vw, 3.5rem);
-    margin: 0 0 1rem;
-    text-shadow: 0 0 20px rgba(217, 70, 239, 0.7);
-}
-
-header p {
-    color: #e9d5ff;
-    font-size: 1.1rem;
-}
-
-/* CONTENIDO */
 
 main {
-    max-width: 1100px;
-    margin: 3rem auto;
-    padding: 0 1.5rem;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
 }
 
 .unidad-seccion {
-    margin-bottom: 4rem;
+    margin-bottom: 3rem;
 }
-
-.unidad-seccion h2 {
-    color: #e9a8ff;
-    border-left: 4px solid var(--secondary-color);
-    padding-left: 1rem;
-    text-shadow: 0 0 15px rgba(217, 70, 239, 0.3);
-}
-
-/* TARJETAS */
 
 .grid-actividades {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 1.5rem;
-    margin-top: 1.5rem;
+    margin-top: 1rem;
 }
 
 .tarjeta-actividad {
-    background: linear-gradient(
-        145deg,
-        rgba(65, 30, 100, 0.9),
-        rgba(30, 14, 55, 0.95)
-    );
-    border: 1px solid rgba(192, 132, 252, 0.25);
-    border-top: 3px solid var(--secondary-color);
-    border-radius: 16px;
-    padding: 1.8rem;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: var(--card-bg);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-top: 4px solid var(--primary-color);
 }
-
-.tarjeta-actividad:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 12px 35px rgba(168, 85, 247, 0.25);
-    border-color: var(--secondary-color);
-}
-
-.tarjeta-actividad h3 {
-    color: #f0abfc;
-}
-
-.tarjeta-actividad p {
-    color: #d8c8e9;
-    line-height: 1.7;
-}
-
-/* BOTONES */
 
 .btn-enlace {
     display: inline-block;
     margin-top: 1rem;
-    padding: 0.75rem 1.4rem;
-    background: linear-gradient(90deg, #9333ea, #d946ef);
+    padding: 0.5rem 1rem;
+    background-color: var(--primary-color);
     color: white;
     text-decoration: none;
-    border-radius: 30px;
-    font-size: 0.95rem;
-    font-weight: 600;
-    box-shadow: 0 0 15px rgba(217, 70, 239, 0.3);
-    transition: all 0.3s ease;
+    border-radius: 4px;
+    font-size: 0.9rem;
 }
 
 .btn-enlace:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 25px rgba(217, 70, 239, 0.65);
-}
-
-/* PIE DE PÁGINA */
-
-footer {
-    text-align: center;
-    padding: 2rem;
-    color: var(--muted-color);
-    border-top: 1px solid rgba(192, 132, 252, 0.2);
-    margin-top: 4rem;
-}
-
-/* CELULARES */
-
-@media (max-width: 600px) {
-    header {
-        padding: 3rem 1rem;
-    }
-
-    main {
-        margin: 2rem auto;
-        padding: 0 1rem;
-    }
-
-    .tarjeta-actividad {
-        padding: 1.3rem;
-    }
+    opacity: 0.9;
 }
