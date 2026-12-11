@@ -1,62 +1,283 @@
-/* css/styles.css */
+
+/* =====================================
+   PORTAFOLIO DE GRAFICACIÓN
+   Diseño minimalista y editorial
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
 :root {
-    --bg-color: #f4f6f9;
-    --text-color: #333;
-    --primary-color: #1a5276;
+    --bg-color: #f5f5f0;
+    --text-color: #242820;
+    --primary-color: #526b4c;
     --card-bg: #ffffff;
+    --muted-color: #777c72;
+    --line-color: #e5e6df;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'DM Sans', sans-serif;
     background-color: var(--bg-color);
     color: var(--text-color);
     margin: 0;
     padding: 0;
 }
 
+/* =====================================
+   ENCABEZADO
+===================================== */
+
 header {
-    background-color: var(--primary-color);
-    color: white;
-    padding: 2rem;
-    text-align: center;
+    min-height: 350px;
+    padding: 85px 8%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(245,245,240,0.97) 0%,
+            rgba(245,245,240,0.90) 48%,
+            rgba(245,245,240,0.12) 100%
+        ),
+        url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1800&q=85');
+
+    background-size: cover;
+    background-position: center 48%;
+    color: var(--text-color);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
 }
 
+header h1 {
+    max-width: 650px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.05;
+    letter-spacing: -2.5px;
+    margin: 0 0 25px;
+}
+
+header h1::after {
+    content: '.';
+    color: var(--primary-color);
+}
+
+header p {
+    font-size: 13px;
+    color: #555b51;
+    margin: 5px 0;
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+header strong {
+    color: var(--primary-color);
+}
+
+/* =====================================
+   CONTENIDO PRINCIPAL
+===================================== */
+
 main {
-    max-width: 900px;
-    margin: 2rem auto;
-    padding: 0 1rem;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 65px 6%;
 }
 
 .unidad-seccion {
-    margin-bottom: 3rem;
+    margin-bottom: 85px;
 }
+
+.unidad-seccion h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 600;
+    letter-spacing: -1.2px;
+    margin: 0;
+    padding-bottom: 17px;
+    border-bottom: 1px solid var(--line-color);
+}
+
+.unidad-seccion h2::before {
+    content: 'COLECCIÓN ACADÉMICA';
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   CUADRÍCULA DE ACTIVIDADES
+===================================== */
 
 .grid-actividades {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
-    margin-top: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
 }
+
+/* =====================================
+   TARJETAS
+===================================== */
 
 .tarjeta-actividad {
     background: var(--card-bg);
-    border-radius: 8px;
-    padding: 1.5rem;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-    border-top: 4px solid var(--primary-color);
+    border: 1px solid #ededeb;
+    border-radius: 3px;
+    padding: 32px;
+    box-shadow: 0 5px 25px rgba(30, 40, 25, 0.025);
+    border-top: none;
+    position: relative;
+    overflow: hidden;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
 }
 
+.tarjeta-actividad::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 38px;
+    height: 3px;
+    background: var(--primary-color);
+    transition: width 0.35s ease;
+}
+
+.tarjeta-actividad:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(30, 40, 25, 0.08);
+    border-color: #d9dfd4;
+}
+
+.tarjeta-actividad:hover::before {
+    width: 100%;
+}
+
+.tarjeta-actividad h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin: 5px 0 15px;
+}
+
+.tarjeta-actividad p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--muted-color);
+    min-height: 75px;
+    margin: 0;
+}
+
+/* =====================================
+   BOTONES
+===================================== */
+
 .btn-enlace {
-    display: inline-block;
-    margin-top: 1rem;
-    padding: 0.5rem 1rem;
-    background-color: var(--primary-color);
-    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 25px;
+    padding: 12px 17px;
+    background-color: transparent;
+    color: var(--text-color);
+    border: 1px solid #bfc5b8;
+    border-radius: 0;
     text-decoration: none;
-    border-radius: 4px;
-    font-size: 0.9rem;
+    font-size: 11px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-enlace::after {
+    content: '↗';
+    font-size: 16px;
 }
 
 .btn-enlace:hover {
-    opacity: 0.9;
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* =====================================
+   RESPONSIVE - TABLET
+===================================== */
+
+@media (max-width: 800px) {
+    header {
+        min-height: 320px;
+        padding: 65px 7%;
+    }
+
+    .grid-actividades {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .tarjeta-actividad {
+        padding: 24px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE - CELULAR
+===================================== */
+
+@media (max-width: 580px) {
+    header {
+        min-height: 330px;
+        padding: 55px 7%;
+        background-position: 60% center;
+    }
+
+    header h1 {
+        font-size: 42px;
+    }
+
+    header p {
+        font-size: 12px;
+    }
+
+    main {
+        padding: 50px 6%;
+    }
+
+    .unidad-seccion {
+        margin-bottom: 65px;
+    }
+
+    .unidad-seccion h2 {
+        font-size: 26px;
+    }
+
+    .grid-actividades {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .tarjeta-actividad {
+        padding: 27px;
+    }
+
+    .tarjeta-actividad p {
+        min-height: auto;
+    }
 }
