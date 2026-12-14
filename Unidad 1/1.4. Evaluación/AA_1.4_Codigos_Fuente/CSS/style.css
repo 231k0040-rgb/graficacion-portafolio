@@ -1,0 +1,195 @@
+/* Configuración general */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+/* Área del robot */
+.robot {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    margin: 20px auto;
+    background-color: rgb(25, 30, 55);
+}
+
+/* Cabeza */
+.cabeza {
+    position: absolute;
+    width: 150px;
+    height: 125px;
+    left: 125px;
+    top: 75px;
+    background-color: rgb(55, 100, 190);
+    border: 3px solid rgb(180, 220, 255);
+
+    
+}
+
+/* Orejas */
+.oreja {
+    position: absolute;
+    width: 39px;
+    height: 49px;
+    top: 38px;
+    background-color: rgb(80, 130, 255);
+    border: 3px solid rgb(180, 220, 255);
+}
+
+.oreja.izquierda {
+    left: -43px;
+}
+
+.oreja.derecha {
+    right: -43px;
+}
+
+/* Ojos */
+.ojo {
+    position: absolute;
+    width: 24px;
+    height: 29px;
+    top: 28px;
+    background-color: rgb(0, 240, 255);
+    border: 4px solid black;
+    border-radius: 50%;
+}
+
+.ojo.izquierdo {
+    left: 28px;
+}
+
+.ojo.derecho {
+    right: 28px;
+}
+
+/* Boca */
+.boca {
+    position: absolute;
+    width: 0;
+    height: 0;
+    left: 52px;
+    top: 87px;
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-top: 20px solid rgb(255, 100, 150);
+}
+
+/* Antena */
+.antena {
+    position: absolute;
+    width: 5px;
+    height: 30px;
+    background-color: rgb(0, 220, 255);
+    left: 198px;
+    top: 45px;
+}
+
+.antena::before {
+    content: "";
+    position: absolute;
+    width: 40px;
+    height: 5px;
+    background-color: rgb(0, 220, 255);
+    left: -17px;
+    top: 0;
+}
+
+.punta {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(255, 80, 150);
+    border-radius: 50%;
+    left: -7px;
+    top: -20px;
+}
+
+/* Cuello */
+.cuello {
+    position: absolute;
+    width: 40px;
+    height: 20px;
+    background-color: rgb(150, 170, 200);
+    left: 180px;
+    top: 200px;
+}
+
+/* Cuerpo */
+.cuerpo {
+    position: absolute;
+    width: 180px;
+    height: 115px;
+    background-color: rgb(100, 80, 220);
+    border: 3px solid black;
+    left: 110px;
+    top: 220px;
+}
+
+/* Panel del pecho */
+.panel {
+    position: absolute;
+    width: 90px;
+    height: 45px;
+    background-color: rgb(0, 220, 200);
+    left: 42px;
+    top: 25px;
+}
+
+/* Botones */
+.boton {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background-color: rgb(255, 220, 50);
+    border-radius: 50%;
+    margin: 15px 9px;
+}
+
+/* Brazos */
+.brazo {
+    position: absolute;
+    width: 8px;
+    height: 60px;
+    background-color: rgb(180, 220, 255);
+    top: 235px;
+}
+
+.brazo.izquierdo {
+    left: 85px;
+    transform: rotate(45deg);
+}
+
+.brazo.derecho {
+    right: 85px;
+    transform: rotate(-45deg);
+}
+
+/* Piernas */
+.pierna {
+    position: absolute;
+    width: 45px;
+    height: 35px;
+    background-color: rgb(80, 130, 255);
+    border: 3px solid rgb(180, 220, 255);
+    top: 335px;
+}
+
+.pierna.izquierda {
+    left: 135px;
+}
+
+.pierna.derecha {
+    left: 220px;
+}
+
+/* Pies */
+.pie {
+    position: absolute;
+    width: 60px;
+    height: 15px;
+    background-color: rgb(0, 220, 255);
+    left: -8px;
+    top: 30px;
+}
