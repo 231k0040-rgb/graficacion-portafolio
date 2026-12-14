@@ -1,18 +1,12 @@
 
-/* =====================================
-   PORTAFOLIO DE GRAFICACIÓN
-   Diseño minimalista y editorial
-===================================== */
-
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-
 :root {
     --bg-color: #f5f5f0;
     --text-color: #242820;
     --primary-color: #526b4c;
+    --primary-dark: #3d5339;
     --card-bg: #ffffff;
     --muted-color: #777c72;
-    --line-color: #e5e6df;
+    --line-color: #e2e5dc;
 }
 
 * {
@@ -21,131 +15,230 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 30px;
 }
 
 body {
-    font-family: 'DM Sans', sans-serif;
-    background-color: var(--bg-color);
-    color: var(--text-color);
     margin: 0;
     padding: 0;
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
 }
 
-/* =====================================
-   ENCABEZADO
-===================================== */
+a {
+    color: inherit;
+}
 
-header {
-    min-height: 350px;
-    padding: 85px 8%;
+.hero {
+    min-height: 570px;
+    padding: 0 8%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
     background:
         linear-gradient(
             90deg,
-            rgba(245,245,240,0.97) 0%,
-            rgba(245,245,240,0.90) 48%,
-            rgba(245,245,240,0.12) 100%
+            rgba(245,245,240,0.98) 0%,
+            rgba(245,245,240,0.91) 50%,
+            rgba(245,245,240,0.35) 100%
         ),
         url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1800&q=85');
-
     background-size: cover;
     background-position: center 48%;
-    color: var(--text-color);
-    text-align: left;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    position: relative;
 }
 
-header h1 {
-    max-width: 650px;
+.navegacion {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(82,107,76,0.2);
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
     font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(38px, 5vw, 65px);
+    font-size: 30px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--primary-color);
+}
+
+.nav-enlaces {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-enlaces a {
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #555b51;
+    transition: color 0.25s ease;
+}
+
+.nav-enlaces a:hover {
+    color: var(--primary-color);
+}
+
+.hero-contenido {
+    max-width: 750px;
+    padding: 85px 0 75px;
+    position: relative;
+    z-index: 1;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: var(--primary-color);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    max-width: 720px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(40px, 5.5vw, 68px);
     line-height: 1.05;
-    letter-spacing: -2.5px;
+    letter-spacing: -2.8px;
     margin: 0 0 25px;
 }
 
-header h1::after {
-    content: '.';
+.hero h1 span {
     color: var(--primary-color);
 }
 
-header p {
+.hero-descripcion {
+    font-size: 15px;
+    color: #555b51;
+    margin: 0 0 22px;
+}
+
+.datos-alumno {
+    border-left: 3px solid var(--primary-color);
+    padding-left: 17px;
+    margin-bottom: 30px;
+}
+
+.datos-alumno p {
+    margin: 6px 0;
     font-size: 13px;
     color: #555b51;
-    margin: 5px 0;
-    max-width: 550px;
-    line-height: 1.7;
 }
 
-header strong {
+.datos-alumno strong {
     color: var(--primary-color);
 }
 
-/* =====================================
-   CONTENIDO PRINCIPAL
-===================================== */
+.btn-principal {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 14px 19px;
+    background: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.btn-principal:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+.btn-principal span {
+    font-size: 17px;
+}
+
+.hero-numero {
+    position: absolute;
+    right: 8%;
+    bottom: 45px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--primary-color);
+    opacity: 0.8;
+}
 
 main {
+    width: 100%;
     max-width: 1250px;
     margin: 0 auto;
-    padding: 65px 6%;
+    padding: 85px 6%;
 }
 
 .unidad-seccion {
-    margin-bottom: 85px;
+    margin-bottom: 100px;
+    scroll-margin-top: 30px;
 }
 
-.unidad-seccion h2 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(25px, 3vw, 36px);
-    font-weight: 600;
-    letter-spacing: -1.2px;
-    margin: 0;
-    padding-bottom: 17px;
-    border-bottom: 1px solid var(--line-color);
+.unidad-encabezado {
+    margin-bottom: 30px;
 }
 
-.unidad-seccion h2::before {
-    content: 'COLECCIÓN ACADÉMICA';
+.unidad-numero {
     display: block;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 9px;
+    font-size: 10px;
     font-weight: 700;
     letter-spacing: 2.5px;
     color: var(--primary-color);
     margin-bottom: 12px;
 }
 
-/* =====================================
-   CUADRÍCULA DE ACTIVIDADES
-===================================== */
+.unidad-encabezado h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(26px, 3vw, 38px);
+    font-weight: 600;
+    letter-spacing: -1.4px;
+    line-height: 1.2;
+    margin: 0;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--line-color);
+}
+
+.unidad-encabezado p {
+    font-size: 13px;
+    color: var(--muted-color);
+    line-height: 1.7;
+    margin: 15px 0 0;
+}
 
 .grid-actividades {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
+    gap: 24px;
     margin-top: 30px;
 }
 
-/* =====================================
-   TARJETAS
-===================================== */
-
 .tarjeta-actividad {
+    min-height: 265px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
     background: var(--card-bg);
-    border: 1px solid #ededeb;
-    border-radius: 3px;
-    padding: 32px;
-    box-shadow: 0 5px 25px rgba(30, 40, 25, 0.025);
-    border-top: none;
+    border: 1px solid #e9ebe5;
+    border-radius: 5px;
+    box-shadow: 0 5px 25px rgba(30,40,25,0.025);
     position: relative;
     overflow: hidden;
     transition:
-        transform 0.35s ease,
-        box-shadow 0.35s ease,
-        border-color 0.35s ease;
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
 }
 
 .tarjeta-actividad::before {
@@ -153,7 +246,7 @@ main {
     position: absolute;
     top: 0;
     left: 0;
-    width: 38px;
+    width: 42px;
     height: 3px;
     background: var(--primary-color);
     transition: width 0.35s ease;
@@ -161,12 +254,21 @@ main {
 
 .tarjeta-actividad:hover {
     transform: translateY(-6px);
-    box-shadow: 0 15px 35px rgba(30, 40, 25, 0.08);
-    border-color: #d9dfd4;
+    box-shadow: 0 16px 35px rgba(30,40,25,0.08);
+    border-color: #d5ddcf;
 }
 
 .tarjeta-actividad:hover::before {
     width: 100%;
+}
+
+.actividad-numero {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--primary-color);
+    margin-bottom: 15px;
 }
 
 .tarjeta-actividad h3 {
@@ -174,20 +276,17 @@ main {
     font-size: 21px;
     font-weight: 600;
     letter-spacing: -0.5px;
-    margin: 5px 0 15px;
+    line-height: 1.3;
+    margin: 0 0 14px;
 }
 
 .tarjeta-actividad p {
+    flex-grow: 1;
     font-size: 13px;
-    line-height: 1.9;
+    line-height: 1.85;
     color: var(--muted-color);
-    min-height: 75px;
     margin: 0;
 }
-
-/* =====================================
-   BOTONES
-===================================== */
 
 .btn-enlace {
     display: inline-flex;
@@ -196,14 +295,17 @@ main {
     gap: 25px;
     margin-top: 25px;
     padding: 12px 17px;
-    background-color: transparent;
+    background: transparent;
     color: var(--text-color);
     border: 1px solid #bfc5b8;
-    border-radius: 0;
+    border-radius: 2px;
     text-decoration: none;
     font-size: 11px;
     font-weight: 700;
-    transition: all 0.3s ease;
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
 }
 
 .btn-enlace::after {
@@ -212,72 +314,170 @@ main {
 }
 
 .btn-enlace:hover {
-    background-color: var(--primary-color);
+    background: var(--primary-color);
     color: white;
     border-color: var(--primary-color);
 }
 
-/* =====================================
-   RESPONSIVE - TABLET
-===================================== */
+.footer {
+    padding: 35px 8%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: #e9ebe3;
+    border-top: 1px solid var(--line-color);
+}
+
+.footer p {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 0;
+}
+
+.footer p span {
+    color: var(--primary-color);
+}
+
+.footer a {
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer small {
+    width: 100%;
+    color: var(--muted-color);
+    font-size: 11px;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 4px;
+}
 
 @media (max-width: 800px) {
-    header {
-        min-height: 320px;
-        padding: 65px 7%;
+    .hero {
+        min-height: 530px;
+        padding: 0 7%;
+    }
+
+    .hero-contenido {
+        padding: 75px 0;
     }
 
     .grid-actividades {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 18px;
     }
 
     .tarjeta-actividad {
         padding: 24px;
     }
-}
 
-/* =====================================
-   RESPONSIVE - CELULAR
-===================================== */
-
-@media (max-width: 580px) {
-    header {
-        min-height: 330px;
-        padding: 55px 7%;
-        background-position: 60% center;
-    }
-
-    header h1 {
-        font-size: 42px;
-    }
-
-    header p {
-        font-size: 12px;
+    .nav-enlaces {
+        gap: 20px;
     }
 
     main {
-        padding: 50px 6%;
+        padding: 70px 6%;
+    }
+}
+
+@media (max-width: 580px) {
+    .hero {
+        min-height: auto;
+        padding: 0 7%;
+        background-position: 60% center;
+    }
+
+    .navegacion {
+        min-height: 70px;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .nav-enlaces {
+        gap: 12px;
+    }
+
+    .nav-enlaces a {
+        font-size: 10px;
+    }
+
+    .hero-contenido {
+        padding: 65px 0 90px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        letter-spacing: -1.8px;
+    }
+
+    .hero-descripcion {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .datos-alumno p {
+        font-size: 12px;
+    }
+
+    .hero-numero {
+        right: 7%;
+        bottom: 25px;
+    }
+
+    main {
+        padding: 55px 6%;
     }
 
     .unidad-seccion {
-        margin-bottom: 65px;
+        margin-bottom: 70px;
     }
 
-    .unidad-seccion h2 {
-        font-size: 26px;
+    .unidad-encabezado h2 {
+        font-size: 27px;
     }
 
     .grid-actividades {
         grid-template-columns: 1fr;
-        gap: 20px;
+        gap: 18px;
     }
 
     .tarjeta-actividad {
+        min-height: auto;
         padding: 27px;
     }
 
     .tarjeta-actividad p {
-        min-height: auto;
+        flex-grow: 0;
+    }
+
+    .footer {
+        padding: 30px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }
