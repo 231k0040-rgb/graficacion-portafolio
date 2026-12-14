@@ -1,0 +1,18 @@
+
+{
+  "name": "aa-31-threejs",
+  "version": "1.0.0",
+  "description": "Practica AA 3.1 - Entorno 3D",
+  "type": "module",
+  "scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview"
+},
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
